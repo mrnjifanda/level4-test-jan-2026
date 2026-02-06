@@ -1,0 +1,31 @@
+
+ENTITIES IDENTIFIED:
+1. USER
+   - Represents users who manage contacts in the system
+
+2. CONTACT
+   - Represents individual contacts stored in the system
+
+
+ATTRIBUTES:
+USER Entity:
+- First name 
+- Last name 
+- Category 
+
+CONTACT Entity:
+- ID 
+- Full Name 
+- Phone 
+- Email 
+- User ID
+
+
+RELATIONSHIPS:
+1. USER to CONTACT: One-to-Many (1:N)
+   - One User can add/create multiple Contacts
+   - Each Contact is added by one User
+  
+
+
+
