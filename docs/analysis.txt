@@ -1,0 +1,21 @@
+2 ENTITIES
+
+1. User
+
+Attributes:
+- User ID
+- First Name
+- Last Name
+- Category (Enum: e.g., 'Admin', 'Staff', 'Manager')
+
+2. Contact
+
+Attributes:
+- Contact ID
+- Full Name
+- Phone
+- Email
+- Added by (Foreign Key _ User ID)
+
+RELATIONSHIP
+- User → Contact (1:N) One User can create or manage many Contacts
