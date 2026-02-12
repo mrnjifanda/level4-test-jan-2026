@@ -1,9 +1,16 @@
 require('dotenv').config();
 const express = require('express');
 const mongoose = require('mongoose');
-
+const cors = require('cors');
 
 const app = express();
+
+// Enable CORS for frontend
+app.use(cors({
+  origin: 'http://localhost:3000', // Next.js default port
+  credentials: true
+}));
+
 app.use(express.json());
 const PORT = process.env.PORT || 5000;
 const DATABASE_URL = process.env.DATABASE_URL || 'mongodb://127.0.0.1:27017/contactsdb';
